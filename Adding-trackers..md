@@ -17,7 +17,7 @@
                        "size": "...",
                        "seeds": "an int",
                        "peers": "an int"
-                   }, ....
+                       }, ....
                     ]
 }
 ```

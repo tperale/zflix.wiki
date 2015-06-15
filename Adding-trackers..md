@@ -24,10 +24,6 @@
 **NB:** The list returned should sort dictionary according to the number of seeders (biggest number on the left).
 **Nb:** Every dictionary entries are strings.
 
-2. `def get_torrent(self, pageLink):`
-
-   Return the file wich will be saved in in a .torrent file.
-
-3. `def get_magnet(self, pageLink):`
+2. `def get_magnet(self, pageLink):`
 
    Return a magnet link (magnet:...) 
